@@ -29,7 +29,7 @@ export const projects: Project[] = [
     context: 'Personal project',
     dates: 'Aug 2026 – Present',
     why:
-      'As a whitewater paddler, I kept running into the same question: will my river actually be runnable on the day I want to go? Gauges only tell you what a river is doing now.',
+      'As a whitewater kayaker, I kept running into the same question: will my river actually be runnable on the day I want to go? Gauges only tell you what a river is doing now.',
     how:
       'River Rat averages hourly NOAA radar rain over each gauge’s watershed and splits 24 years of USGS flow history into a library of past storms. For a new storm, it replays the 60 most similar past storms from today’s flow and checks each outcome against the reach’s runnable range, which gives a daily chance of running up to 6 days out.',
     result:
