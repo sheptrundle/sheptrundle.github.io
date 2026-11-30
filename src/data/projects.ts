@@ -104,4 +104,20 @@ export const projects: Project[] = [
     image: 'projects/chess.png',
     imageWidth: '260px',
   },
+  {
+    slug: 'charlottesville-zoning',
+    name: 'Charlottesville Zoning with GIS',
+    context: 'UVA GIS Methods Group Project',
+    dates: 'Nov 2026 – Dec 2026',
+    why:
+      'Housing costs in Charlottesville keep rising, and much of the city’s residential land is zoned only for low-density, single-family homes. Using ArcGIS Pro we looked for where restrictive zoning limits housing in areas that could support more people.',
+    how:
+      'On a team of four, I made the household income map. I combined Census income data with the city’s parcel, assessment, and neighborhood data, using table joins and spatial joins to link them, and summarized income by neighborhood.',
+    result:
+      'My map showed average income ranging from about $28,000 to $182,000 across neighborhoods, a roughly 6.5x gap, with the highest incomes clustered in the north and northwest. Together, our maps pointed to upzoning first in the north and northwest and adding housing near the busiest transit.',
+    tech: ['ArcGIS Pro', 'Python', 'Data cleaning and analysis', 'Excel'],
+    links: [{ label: 'Read the Report', href: 'papers/charlottesville-zoning-slides.pdf' }],
+    image: 'projects/charlottesville-income-map.jpg',
+    imageWidth: '260px',
+  },
 ];
