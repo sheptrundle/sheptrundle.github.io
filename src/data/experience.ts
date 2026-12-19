@@ -29,7 +29,7 @@ export const experience: Experience[] = [
     ],
   },
   {
-    role: 'Data & Analytics Intern',
+    role: 'Junior Associate',
     org: 'Global Prairie',
     location: 'Denver, CO',
     start: 'Jun 2025',
