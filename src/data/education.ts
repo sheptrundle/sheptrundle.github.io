@@ -22,7 +22,7 @@ export const schools: School[] = [
     location: 'Charlottesville, VA',
     dates: 'Class of 2027',
     degree: 'B.A. Computer Science, Minor in Data Science',
-    detail: '3.77 GPA · Dean’s List',
+    detail: '3.8 GPA',
     courses: [
       {
         code: 'CS 3100',
