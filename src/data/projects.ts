@@ -29,11 +29,11 @@ export const projects: Project[] = [
     context: 'Personal project',
     dates: 'Aug 2026 – Present',
     why:
-      'As a whitewater kayaker, I kept running into the same question: will my river actually be runnable on the day I want to go? Gauges only tell you what a river is doing now.',
+      'As a whitewater kayaker, I kept running into the same question of whether a river actually be runnable on the day I want to go. Gauges only tell you what a river is doing now.',
     how:
       'River Rat averages hourly NOAA radar rain over each gauge’s watershed and splits 24 years of USGS flow history into a library of past storms. For a new storm, it replays the 60 most similar past storms from today’s flow and checks each outcome against the reach’s runnable range, which gives a daily chance of running up to 6 days out.',
     result:
-      'It is live at river-rat.app, with the rain response of 400+ rivers modeled. On 62,000 held-out storms it cut forecast error by 40% compared with a baseline, and its probabilities hold up: rivers ran 84% of the time when predicted at 70–90%.',
+      'It is live at river-rat.app, with the rain response of 400+ rivers modeled. On 62,000 held-out storms it cut forecast error by 40% compared with a baseline, and its probabilities hold up. Rivers ran 84% of the time when predicted at 70–90%.',
     tech: ['Python', 'PostgreSQL', 'React', 'TypeScript', 'Docker', 'Claude Code for CLI'],
     links: [
       { label: 'Live site', href: 'https://river-rat.app' },
@@ -66,7 +66,7 @@ export const projects: Project[] = [
     context: 'UVA CS Undergraduate Research',
     dates: 'Apr 2025 – May 2025',
     why:
-      'Language models now sit inside hiring tools, moderation systems, and chatbots, so a model that treats people differently because of their gender or race can do real harm without anyone noticing.',
+      'Language models now sit inside hiring tools, moderation systems, and chatbots, so a model that treats people differently because of demographics can do real harm without anyone noticing.',
     how:
       'On a team of four, we ran a Hugging Face NLP model on 250 unique sentences, perturbing each one by swapping demographic terms, and measured how the model’s sensitivity and toxicity scores shifted across 24 inputs.',
     result:
@@ -94,7 +94,7 @@ export const projects: Project[] = [
     name: 'Chess',
     context: 'Personal project',
     dates: '',
-    why: 'I wanted to build a complete, working game entirely by hand, without AI.',
+    why: 'I wanted to build a complete game entirely by hand, without AI.',
     how:
       'I built it in Java with JavaFX, writing all of the game logic myself and drawing the board and piece art from scratch.',
     result:
